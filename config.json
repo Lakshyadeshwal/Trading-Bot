@@ -1,0 +1,89 @@
+{
+  "symbols": [
+    "RELIANCE.NS"
+  ],
+  "primary_symbol": "RELIANCE.NS",
+  "data_source": "yfinance",
+  "timeframes": [
+    "5m",
+    "15m",
+    "1h"
+  ],
+  "primary_timeframe": "15m",
+  "history_days": {
+    "5m": 30,
+    "15m": 55,
+    "1h": 365
+  },
+  "cache_dir": "cache",
+  "retries": 3,
+  "retry_delay_seconds": 2,
+  "request_timeout_seconds": 15,
+  "stale_after_minutes": 5,
+  "completion_grace_seconds": 60,
+  "market": {
+    "timezone": "Asia/Kolkata",
+    "open": "09:15",
+    "close": "15:30",
+    "holidays": {
+      "2026": [
+        "2026-01-15",
+        "2026-01-26",
+        "2026-03-03",
+        "2026-03-26",
+        "2026-03-31",
+        "2026-04-03",
+        "2026-04-14",
+        "2026-05-01",
+        "2026-05-28",
+        "2026-06-26",
+        "2026-09-14",
+        "2026-10-02",
+        "2026-10-20",
+        "2026-11-10",
+        "2026-11-24",
+        "2026-12-25"
+      ],
+      "2027": [
+        "2027-01-26",
+        "2027-03-10",
+        "2027-03-22",
+        "2027-03-26",
+        "2027-04-14",
+        "2027-04-15",
+        "2027-04-19",
+        "2027-05-17",
+        "2027-06-16",
+        "2027-10-29"
+      ]
+    }
+  },
+  "capital": 100000,
+  "auto_trade": true,
+  "db": "bot.db",
+  "watch_seconds": 60,
+  "risk": {
+    "per_trade": 0.005,
+    "max_alloc": 0.25,
+    "max_daily_loss": 0.02,
+    "max_positions": 2,
+    "max_consecutive_losses": 3,
+    "stop_atr": 1.5,
+    "target_atr": 3.0,
+    "last_entry": "15:00",
+    "square_off": "15:15"
+  },
+  "costs": {
+    "brokerage_pct": 0.0003,
+    "brokerage_cap": 20,
+    "stt_sell": 0.00025,
+    "exchange": 3e-05,
+    "gst": 0.18,
+    "stamp_buy": 3e-05,
+    "slippage": 0.0005
+  },
+  "ollama": {
+    "url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b"
+  }
+}
